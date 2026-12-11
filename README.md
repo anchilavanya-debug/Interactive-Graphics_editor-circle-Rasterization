@@ -2,7 +2,13 @@
 
 A mini-project demonstrating an interactive 2D graphics application built with Python, PyQt5 for the GUI, and PyOpenGL for rendering. This application allows users to draw various shapes using classic graphics algorithms, apply transformations, style them, and save their work.
 
+## Live Demo Reference
 
+Explore the interactive circle rasterization demo:
+
+[Open Circle Rasterization Demo](https://vinisouza128.github.io/pixel-round/)
+
+This reference demonstrates pixel-based circle and ellipse drawing.
 <img width="976" height="761" alt="image" src="https://github.com/user-attachments/assets/50a8647c-a538-4e2c-a0e2-4f4a97875fde" />
 
 
