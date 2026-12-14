@@ -1,6 +1,6 @@
 # Interactive Circle Rasterization
 
-**Live Project:** [Open Interactive Circle Rasterization](https://anchilavanya-debug.github.io/project-1/)
+**Live Project:** [Open Interactive Circle Rasterization](https://anchilavanya-debug.github.io//Interactive-Graphics_editor-circle-Rasterization/)
 
 A browser-based computer graphics project for exploring how a circle is represented on a fixed point grid. Set a centre with a click, choose a radius by dragging, and view the circle together with the nearby selected grid points.
 
