@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Circle Rasterization</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <p class="eyebrow">COMPUTER GRAPHICS • PROJECT 1</p>
+      <h1>Interactive Circle Rasterization</h1>
+      <p class="subtitle">Draw a circle on a 20 × 20 point grid and explore its rasterized boundary.</p>
+    </header>
+
+    <section class="workspace">
+      <div class="toolbar">
+        <div class="instructions">
+          <strong>How to use</strong>
+          <span>1. Click to set the centre</span>
+          <span>2. Drag to set the radius</span>
+          <span>3. Release to rasterize</span>
+        </div>
+        <button id="clearBtn" type="button">Clear drawing</button>
+      </div>
+
+      <div class="canvas-wrap">
+        <canvas id="drawing" aria-label="20 by 20 interactive point grid"></canvas>
+      </div>
+
+      <div class="legend">
+        <span><i class="dot gray"></i> Grid points</span>
+        <span><i class="dot blue"></i> Selected nearest points</span>
+        <span><i class="line blue-line"></i> Original circle</span>
+        <span><i class="line red-line"></i> Inner / outer circles</span>
+      </div>
+      <p id="status" role="status">Click anywhere inside the grid to choose the circle centre.</p>
+    </section>
+
+    <section class="details">
+      <h2>What the visualization shows</h2>
+      <ul>
+        <li>A fixed 20 × 20 grid containing 400 points.</li>
+        <li>The centre is set by the mouse position, not snapped to a grid point.</li>
+        <li>On release, the nearest grid points to the circle circumference are highlighted in blue.</li>
+        <li>The original circle is thick blue; inner and outer guide circles are thin red.</li>
+        <li>Starting a new circle clears the previous result.</li>
+      </ul>
+      <p class="note">The inner and outer guide circles are offset by one grid spacing from the original radius.</p>
+    </section>
+
+    <footer>Interactive Circle Rasterization • HTML, CSS and JavaScript</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

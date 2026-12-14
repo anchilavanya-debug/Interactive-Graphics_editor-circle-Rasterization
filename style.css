@@ -1,0 +1,35 @@
+* { box-sizing: border-box; }
+:root { color-scheme: light; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+body { margin: 0; background: #f3f6fb; color: #172033; }
+.app { width: min(100% - 32px, 980px); margin: 34px auto; }
+header { text-align: center; margin-bottom: 22px; }
+.eyebrow { color: #315bba; font-size: 11px; font-weight: 800; letter-spacing: .16em; margin: 0 0 8px; }
+h1 { margin: 0; font-size: clamp(27px, 4vw, 40px); letter-spacing: -.035em; }
+.subtitle { color: #637089; margin: 10px 0 0; }
+.workspace, .details { background: white; border: 1px solid #e1e7f0; border-radius: 18px; box-shadow: 0 12px 35px rgba(30, 50, 90, .07); padding: 20px; }
+.toolbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 16px; }
+.instructions { display: flex; flex-wrap: wrap; gap: 8px 16px; color: #68748a; font-size: 13px; }
+.instructions strong { color: #172033; }
+button { border: 0; border-radius: 10px; background: #1f4fbf; color: white; padding: 11px 16px; font-weight: 700; cursor: pointer; }
+button:hover { background: #183f9a; }
+.canvas-wrap { width: 100%; display: flex; justify-content: center; background: #fbfcff; border: 1px solid #e7ecf4; border-radius: 14px; padding: 10px; }
+canvas { display: block; width: min(100%, 650px); aspect-ratio: 1 / 1; touch-action: none; cursor: crosshair; }
+.legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 22px; padding: 16px 4px 8px; color: #5d687d; font-size: 12px; }
+.legend span { display: inline-flex; align-items: center; gap: 7px; }
+.dot { width: 9px; height: 9px; display: inline-block; border-radius: 50%; }
+.gray { background: #aeb8c8; } .blue { background: #1765e8; }
+.line { width: 23px; height: 0; border-top: 3px solid; display: inline-block; }
+.blue-line { border-color: #1765e8; } .red-line { border-color: #e04444; border-top-width: 2px; }
+#status { text-align: center; color: #315bba; background: #f1f5ff; border-radius: 9px; padding: 11px; margin: 8px 0 0; font-size: 13px; }
+.details { margin-top: 18px; }
+.details h2 { font-size: 18px; margin: 0 0 10px; }
+.details ul { margin: 0; padding-left: 21px; color: #58657b; line-height: 1.8; font-size: 14px; }
+.note { color: #7a8497; font-size: 12px; margin-bottom: 0; }
+footer { text-align: center; color: #8791a3; font-size: 12px; padding: 20px 0; }
+@media (max-width: 620px) {
+  .app { width: min(100% - 18px, 980px); margin: 18px auto; }
+  .workspace, .details { padding: 12px; }
+  .toolbar { align-items: flex-start; flex-direction: column; }
+  .instructions { flex-direction: column; gap: 5px; }
+  button { width: 100%; }
+}
