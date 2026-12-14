@@ -1,4 +1,4 @@
-Interactive Circle Rasterization
+#Interactive Circle Rasterization
 
 A simple, interactive computer graphics project that demonstrates how a mathematical circle can be represented using points on a digital grid.
 
